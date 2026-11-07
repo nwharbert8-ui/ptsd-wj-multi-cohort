@@ -74,8 +74,8 @@ AI_MODELS = "Claude Opus 4.8 and Claude Opus 5"
 # Zenodo is deliberately omitted. output-standards.md dropped it from the standard on
 # 2026-08-17 in favour of a tagged GitHub release, which satisfies the "documented by
 # version" requirement, and the author confirmed GitHub only on 2026-11-06.
-CODE_VERSION_TAG = "v2.0.0"
-CODE_RELEASE_CONFIRMED = False
+CODE_VERSION_TAG = "v2.0.1"
+CODE_RELEASE_CONFIRMED = True  # v2.0.0 pushed and released 2026-11-07, commit 8a670be
 
 # ----------------------- robustness numbers from the pipeline -----------------------
 KEY = "0.2"   # the stratum the military claim leans on
@@ -718,7 +718,9 @@ head("Data Availability")
 para(f"All datasets are publicly available from the Gene Expression Omnibus: GSE97356, "
      f"GSE81761, GSE67663. The leukocyte lineage panel used for the primary cell-type "
      f"adjustment is from the Human Protein Atlas Blood Atlas (Uhlen et al., 2019) and is "
-     f"reproduced in Supplementary Table S4. Analysis code written by Drake H. Harbert is "
+     f"summarized with its per-lineage platform coverage, selection rule, retrieval date "
+     f"and source archive checksum in Supplementary Table S4; the full gene list is in the "
+     f"analysis repository below. Analysis code written by Drake H. Harbert is "
      f"available on GitHub at https://github.com/nwharbert8-ui/ptsd-wj-multi-cohort, "
      f"release tag {CODE_VERSION_TAG}, which reproduces every result reported here. "
      f"Analyses were run on Python 3 with numpy, scipy and pandas, with the random seed "

@@ -70,21 +70,43 @@ def main():
         print("=" * 74)
         return 1
 
+    # The code-archive blockers are the only ones whose state this script can read, so
+    # they are reported from the flag rather than printed unconditionally. A checklist
+    # that tells the author to redo finished work stops being read.
+    src = open(os.path.join(HERE, "build_manuscript_r4.py"), encoding="utf-8").read()
+    released = "\nCODE_RELEASE_CONFIRMED = True" in src
+    if released:
+        release_lines = [
+            "",
+            "CODE ARCHIVE: CLEARED",
+            "  [x] Release v2.0.0 pushed and published, GitHub only, no Zenodo (a DOI'd",
+            "      archive left the output standard on 2026-08-17 because the unresolved",
+            "      placeholder was itself a submission risk).",
+            "  [x] CODE_RELEASE_CONFIRMED = True, so the Data Availability statement is",
+            "      no longer claiming a tag that does not exist.",
+            "  [ ] Still confirm by eye that the released tree reproduces this build, and",
+            "      that v1.0.0 is described as superseded rather than silently left to look",
+            "      current.",
+            "",
+        ]
+    else:
+        release_lines = [
+            "",
+            "BLOCKERS, must be cleared before upload",
+            "  [ ] Push the current pipelines and build scripts to the public repository and",
+            "      cut release v2.0.0. The existing tag is v1.0.0 from 21 March 2026,",
+            "      predates the Layer 2I correction, the cell-type analysis and the HPA",
+            "      panel, and does NOT reproduce this manuscript. GitHub release only, no",
+            "      Zenodo: a DOI'd archive was removed from the output standard on",
+            "      2026-08-17 because the unresolved placeholder was itself a risk.",
+            "  [ ] Set CODE_RELEASE_CONFIRMED = True in build_manuscript_r4.py and rebuild.",
+            "  [ ] Update the GitHub repository description if it still names the wrong",
+            "      journal.",
+            "",
+        ]
     print("  BUILD COMPLETE. PRE-SUBMISSION CHECKLIST")
     print("=" * 74)
-    for line in [
-        "",
-        "BLOCKERS, must be cleared before upload",
-        "  [ ] Push the current pipelines and build scripts to the public repository and",
-        "      cut release v2.0.0. The existing tag is v1.0.0 from 21 March 2026, predates",
-        "      the Layer 2I correction, the cell-type analysis and the HPA panel, and does",
-        "      NOT reproduce this manuscript. GitHub release only, no Zenodo: a DOI'd",
-        "      archive was removed from the output standard on 2026-08-17 because the",
-        "      unresolved placeholder was itself a submission risk.",
-        "  [ ] Set CODE_RELEASE_CONFIRMED = True in build_manuscript_r4.py and rebuild.",
-        "  [ ] Update the GitHub repository description, which still reads",
-        "      'Translational Psychiatry submission'.",
-        "",
+    for line in release_lines + [
         "READ-THROUGH, author only",
         "  [ ] Read Manuscript_R4.docx aloud end to end. This is the check for the",
         "      readability complaint; nothing automated substitutes for it.",
