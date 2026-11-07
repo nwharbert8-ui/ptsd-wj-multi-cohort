@@ -1,0 +1,91 @@
+[
+  {
+    "gse_id": "GSE97356",
+    "name": "WTC Responders (Kuan et al. 2017)",
+    "n_genes_capped": 13980,
+    "n_ctrl": 201,
+    "n_ptsd": 123,
+    "wj_unsigned_capped": 0.8537,
+    "wj_shifted_capped": 0.949,
+    "wj_unsigned_celltype_adj": 0.6597,
+    "covariates_used": [],
+    "perm_diff_corr": {
+      "FKBP5": {
+        "gene": "FKBP5",
+        "obs_mean_abs_dr": 0.159,
+        "perm_p": 0.016983016983016984,
+        "n_perm": 1000
+      },
+      "SIGMAR1": {
+        "gene": "SIGMAR1",
+        "obs_mean_abs_dr": 0.0646,
+        "perm_p": 0.5374625374625375,
+        "n_perm": 1000
+      }
+    }
+  },
+  {
+    "gse_id": "GSE81761",
+    "name": "Military PTSD (Breen et al. 2015)",
+    "n_genes_capped": 15000,
+    "n_ctrl": 47,
+    "n_ptsd": 62,
+    "wj_unsigned_capped": 0.7327,
+    "wj_shifted_capped": 0.8649,
+    "wj_unsigned_celltype_adj": 0.6139,
+    "covariates_used": [
+      "sex",
+      "age"
+    ],
+    "wj_unsigned_covariate_adj": 0.7427,
+    "perm_diff_corr": {
+      "FKBP5": {
+        "gene": "FKBP5",
+        "obs_mean_abs_dr": 0.117,
+        "perm_p": 0.6103896103896104,
+        "n_perm": 1000
+      },
+      "SIGMAR1": {
+        "gene": "SIGMAR1",
+        "obs_mean_abs_dr": 0.1005,
+        "perm_p": 0.8751248751248751,
+        "n_perm": 1000
+      }
+    }
+  },
+  {
+    "gse_id": "GSE67663",
+    "name": "PTSD + Depression Comorbidity",
+    "n_genes_capped": 8557,
+    "n_ctrl": 72,
+    "n_ptsd": 112,
+    "wj_unsigned_capped": 0.5439,
+    "wj_shifted_capped": 0.8841,
+    "wj_unsigned_celltype_adj": 0.5012,
+    "covariates_used": [
+      "sex",
+      "age",
+      "rin",
+      "principal_comp",
+      "principal_comp",
+      "principal_comp",
+      "principal_comp",
+      "principal_comp"
+    ],
+    "wj_unsigned_covariate_adj": 0.5493,
+    "perm_diff_corr": {
+      "FKBP5": {
+        "gene": "FKBP5",
+        "obs_mean_abs_dr": 0.1287,
+        "perm_p": 0.24575424575424576,
+        "n_perm": 1000
+      },
+      "SIGMAR1": {
+        "gene": "SIGMAR1",
+        "obs_mean_abs_dr": 0.1436,
+        "perm_p": 0.10789210789210789,
+        "n_perm": 1000
+      }
+    }
+  }
+]

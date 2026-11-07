@@ -1,0 +1,14 @@
+{
+  "methodology": "WJ-native",
+  "fundamental_unit": "individual gene (probe-collapsed gene symbol)",
+  "pairwise_matrix": "full, no pre-filtering beyond variance-based gene cap",
+  "correlation_method": "Spearman",
+  "fdr_scope": "not applicable; permutation inference on stratified rates",
+  "domain_conventional_methods": "comparison only",
+  "random_seed": 42,
+  "pipeline_file": "celltype_robustness_r4.py",
+  "execution_date": "2026-11-06",
+  "wj_compliance_status": "PASS",
+  "null_model": "label permutation, group sizes preserved, label-blind adjustment applied before permutation",
+  "note": "Directional (sign-flip) inference per Layer 2I: direct stratified pair-level rate tested against a structure-preserving null, never against a 50% chance rate, and never derived from the shifted-minus-unsigned WJ gap."
+}

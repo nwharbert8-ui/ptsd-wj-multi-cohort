@@ -1,0 +1,377 @@
+{
+  "GSE97356": {
+    "name": "WTC Responders (Kuan et al. 2017)",
+    "n_genes": 13980,
+    "n_ctrl": 201,
+    "n_ptsd": 123,
+    "sign_flip_within_condition": [
+      {
+        "min_abs_r": 0.0,
+        "n_pairs": 97713210,
+        "n_flip": 2973021,
+        "obs_pvc_pct": 3.0426,
+        "ctrl_split_pct": 3.0753,
+        "ptsd_split_pct": 5.5344,
+        "within_cond_pct": 4.3049,
+        "excess_pct": -1.2623,
+        "label_null_mean_pct": 2.5408,
+        "label_null_sd_pct": 0.451,
+        "p_obs_ge_null": 0.1429
+      },
+      {
+        "min_abs_r": 0.05,
+        "n_pairs": 92567399,
+        "n_flip": 902309,
+        "obs_pvc_pct": 0.9748,
+        "ctrl_split_pct": 1.2117,
+        "ptsd_split_pct": 2.7701,
+        "within_cond_pct": 1.9909,
+        "excess_pct": -1.0161,
+        "label_null_mean_pct": 0.7372,
+        "label_null_sd_pct": 0.3077,
+        "p_obs_ge_null": 0.1718
+      },
+      {
+        "min_abs_r": 0.1,
+        "n_pairs": 88285339,
+        "n_flip": 149600,
+        "obs_pvc_pct": 0.1695,
+        "ctrl_split_pct": 0.3664,
+        "ptsd_split_pct": 1.1613,
+        "within_cond_pct": 0.7639,
+        "excess_pct": -0.5944,
+        "label_null_mean_pct": 0.1307,
+        "label_null_sd_pct": 0.1114,
+        "p_obs_ge_null": 0.2048
+      },
+      {
+        "min_abs_r": 0.2,
+        "n_pairs": 79466622,
+        "n_flip": 400,
+        "obs_pvc_pct": 0.0005,
+        "ctrl_split_pct": 0.0155,
+        "ptsd_split_pct": 0.1228,
+        "within_cond_pct": 0.0692,
+        "excess_pct": -0.0687,
+        "label_null_mean_pct": 0.0007,
+        "label_null_sd_pct": 0.002,
+        "p_obs_ge_null": 0.2318
+      },
+      {
+        "min_abs_r": 0.3,
+        "n_pairs": 68476844,
+        "n_flip": 0,
+        "obs_pvc_pct": 0.0,
+        "ctrl_split_pct": 0.0001,
+        "ptsd_split_pct": 0.0098,
+        "within_cond_pct": 0.005,
+        "excess_pct": -0.005,
+        "label_null_mean_pct": 0.0,
+        "label_null_sd_pct": 0.0,
+        "p_obs_ge_null": 1.0
+      },
+      {
+        "min_abs_r": 0.5,
+        "n_pairs": 40448774,
+        "n_flip": 0,
+        "obs_pvc_pct": 0.0,
+        "ctrl_split_pct": 0.0,
+        "ptsd_split_pct": 0.0,
+        "within_cond_pct": 0.0,
+        "excess_pct": -0.0,
+        "label_null_mean_pct": 0.0,
+        "label_null_sd_pct": 0.0,
+        "p_obs_ge_null": 1.0
+      }
+    ],
+    "sigmar1_pair_perm": [
+      {
+        "pair": "SIGMAR1-AHCY",
+        "r_ctrl": 0.704,
+        "r_ptsd": 0.726,
+        "preservation_pct": 103.1,
+        "abs_delta_r": 0.022,
+        "perm_p": 0.7433,
+        "n_perm": 1000
+      },
+      {
+        "pair": "SIGMAR1-MAT2A",
+        "r_ctrl": 0.62,
+        "r_ptsd": 0.705,
+        "preservation_pct": 113.8,
+        "abs_delta_r": 0.086,
+        "perm_p": 0.2667,
+        "n_perm": 1000
+      },
+      {
+        "pair": "SIGMAR1-MTHFR",
+        "r_ctrl": 0.645,
+        "r_ptsd": 0.672,
+        "preservation_pct": 104.2,
+        "abs_delta_r": 0.027,
+        "perm_p": 0.7293,
+        "n_perm": 1000
+      },
+      {
+        "pair": "SIGMAR1-MTR",
+        "r_ctrl": 0.552,
+        "r_ptsd": 0.681,
+        "preservation_pct": 123.4,
+        "abs_delta_r": 0.129,
+        "perm_p": 0.1089,
+        "n_perm": 1000
+      }
+    ],
+    "_done": true
+  },
+  "GSE81761": {
+    "name": "Military PTSD (Breen et al. 2015)",
+    "n_genes": 15000,
+    "n_ctrl": 47,
+    "n_ptsd": 62,
+    "sign_flip_within_condition": [
+      {
+        "min_abs_r": 0.0,
+        "n_pairs": 112492500,
+        "n_flip": 12017887,
+        "obs_pvc_pct": 10.6833,
+        "ctrl_split_pct": 13.4908,
+        "ptsd_split_pct": 11.45,
+        "within_cond_pct": 12.4704,
+        "excess_pct": -1.7871,
+        "label_null_mean_pct": 8.5866,
+        "label_null_sd_pct": 0.6303,
+        "p_obs_ge_null": 0.007
+      },
+      {
+        "min_abs_r": 0.05,
+        "n_pairs": 101406972,
+        "n_flip": 6929467,
+        "obs_pvc_pct": 6.8333,
+        "ctrl_split_pct": 9.8076,
+        "ptsd_split_pct": 7.6537,
+        "within_cond_pct": 8.7306,
+        "excess_pct": -1.8973,
+        "label_null_mean_pct": 4.6957,
+        "label_null_sd_pct": 0.6099,
+        "p_obs_ge_null": 0.007
+      },
+      {
+        "min_abs_r": 0.1,
+        "n_pairs": 92126618,
+        "n_flip": 3597798,
+        "obs_pvc_pct": 3.9053,
+        "ctrl_split_pct": 6.6491,
+        "ptsd_split_pct": 4.6534,
+        "within_cond_pct": 5.6513,
+        "excess_pct": -1.746,
+        "label_null_mean_pct": 2.147,
+        "label_null_sd_pct": 0.457,
+        "p_obs_ge_null": 0.007
+      },
+      {
+        "min_abs_r": 0.2,
+        "n_pairs": 77202782,
+        "n_flip": 670162,
+        "obs_pvc_pct": 0.8681,
+        "ctrl_split_pct": 2.4608,
+        "ptsd_split_pct": 1.2402,
+        "within_cond_pct": 1.8505,
+        "excess_pct": -0.9824,
+        "label_null_mean_pct": 0.2442,
+        "label_null_sd_pct": 0.1178,
+        "p_obs_ge_null": 0.006
+      },
+      {
+        "min_abs_r": 0.3,
+        "n_pairs": 63930116,
+        "n_flip": 65035,
+        "obs_pvc_pct": 0.1017,
+        "ctrl_split_pct": 0.6532,
+        "ptsd_split_pct": 0.1998,
+        "within_cond_pct": 0.4265,
+        "excess_pct": -0.3248,
+        "label_null_mean_pct": 0.0111,
+        "label_null_sd_pct": 0.0114,
+        "p_obs_ge_null": 0.003
+      },
+      {
+        "min_abs_r": 0.5,
+        "n_pairs": 34311015,
+        "n_flip": 9,
+        "obs_pvc_pct": 0.0,
+        "ctrl_split_pct": 0.0133,
+        "ptsd_split_pct": 0.0008,
+        "within_cond_pct": 0.0071,
+        "excess_pct": -0.007,
+        "label_null_mean_pct": 0.0,
+        "label_null_sd_pct": 0.0,
+        "p_obs_ge_null": 0.003
+      }
+    ],
+    "sigmar1_pair_perm": [
+      {
+        "pair": "SIGMAR1-AHCY",
+        "r_ctrl": -0.284,
+        "r_ptsd": -0.421,
+        "preservation_pct": 147.9,
+        "abs_delta_r": 0.136,
+        "perm_p": 0.4156,
+        "n_perm": 1000
+      },
+      {
+        "pair": "SIGMAR1-MAT2A",
+        "r_ctrl": -0.333,
+        "r_ptsd": -0.423,
+        "preservation_pct": 127.1,
+        "abs_delta_r": 0.09,
+        "perm_p": 0.5644,
+        "n_perm": 1000
+      },
+      {
+        "pair": "SIGMAR1-MTHFR",
+        "r_ctrl": -0.185,
+        "r_ptsd": -0.159,
+        "preservation_pct": 86.0,
+        "abs_delta_r": 0.026,
+        "perm_p": 0.8901,
+        "n_perm": 1000
+      },
+      {
+        "pair": "SIGMAR1-MTR",
+        "r_ctrl": -0.432,
+        "r_ptsd": -0.412,
+        "preservation_pct": 95.5,
+        "abs_delta_r": 0.02,
+        "perm_p": 0.9041,
+        "n_perm": 1000
+      }
+    ],
+    "_done": true
+  },
+  "GSE67663": {
+    "name": "PTSD + Depression Comorbidity",
+    "n_genes": 8557,
+    "n_ctrl": 72,
+    "n_ptsd": 112,
+    "sign_flip_within_condition": [
+      {
+        "min_abs_r": 0.0,
+        "n_pairs": 36606846,
+        "n_flip": 9270949,
+        "obs_pvc_pct": 25.3257,
+        "ctrl_split_pct": 34.0558,
+        "ptsd_split_pct": 27.7628,
+        "within_cond_pct": 30.9093,
+        "excess_pct": -5.5836,
+        "label_null_mean_pct": 24.3617,
+        "label_null_sd_pct": 0.6715,
+        "p_obs_ge_null": 0.0879
+      },
+      {
+        "min_abs_r": 0.05,
+        "n_pairs": 24579748,
+        "n_flip": 3865416,
+        "obs_pvc_pct": 15.726,
+        "ctrl_split_pct": 28.3795,
+        "ptsd_split_pct": 19.8486,
+        "within_cond_pct": 24.1141,
+        "excess_pct": -8.3881,
+        "label_null_mean_pct": 14.5426,
+        "label_null_sd_pct": 0.8377,
+        "p_obs_ge_null": 0.0979
+      },
+      {
+        "min_abs_r": 0.1,
+        "n_pairs": 16273185,
+        "n_flip": 1234464,
+        "obs_pvc_pct": 7.5859,
+        "ctrl_split_pct": 22.074,
+        "ptsd_split_pct": 12.1872,
+        "within_cond_pct": 17.1306,
+        "excess_pct": -9.5447,
+        "label_null_mean_pct": 6.5831,
+        "label_null_sd_pct": 0.7069,
+        "p_obs_ge_null": 0.1009
+      },
+      {
+        "min_abs_r": 0.2,
+        "n_pairs": 7022191,
+        "n_flip": 49586,
+        "obs_pvc_pct": 0.7061,
+        "ctrl_split_pct": 10.0814,
+        "ptsd_split_pct": 2.5753,
+        "within_cond_pct": 6.3283,
+        "excess_pct": -5.6222,
+        "label_null_mean_pct": 0.4987,
+        "label_null_sd_pct": 0.1368,
+        "p_obs_ge_null": 0.0799
+      },
+      {
+        "min_abs_r": 0.3,
+        "n_pairs": 2730736,
+        "n_flip": 384,
+        "obs_pvc_pct": 0.0141,
+        "ctrl_split_pct": 2.8369,
+        "ptsd_split_pct": 0.2254,
+        "within_cond_pct": 1.5312,
+        "excess_pct": -1.5171,
+        "label_null_mean_pct": 0.0088,
+        "label_null_sd_pct": 0.0051,
+        "p_obs_ge_null": 0.1119
+      },
+      {
+        "min_abs_r": 0.5,
+        "n_pairs": 252872,
+        "n_flip": 0,
+        "obs_pvc_pct": 0.0,
+        "ctrl_split_pct": 0.0316,
+        "ptsd_split_pct": 0.0001,
+        "within_cond_pct": 0.0158,
+        "excess_pct": -0.0158,
+        "label_null_mean_pct": 0.0,
+        "label_null_sd_pct": 0.0,
+        "p_obs_ge_null": 1.0
+      }
+    ],
+    "sigmar1_pair_perm": [
+      {
+        "pair": "SIGMAR1-AHCY",
+        "r_ctrl": 0.367,
+        "r_ptsd": 0.411,
+        "preservation_pct": 112.2,
+        "abs_delta_r": 0.045,
+        "perm_p": 0.7233,
+        "n_perm": 1000
+      },
+      {
+        "pair": "SIGMAR1-MAT2A",
+        "r_ctrl": 0.055,
+        "r_ptsd": 0.058,
+        "preservation_pct": 104.4,
+        "abs_delta_r": 0.002,
+        "perm_p": 0.99,
+        "n_perm": 1000
+      },
+      {
+        "pair": "SIGMAR1-MTHFR",
+        "r_ctrl": 0.211,
+        "r_ptsd": 0.054,
+        "preservation_pct": 25.6,
+        "abs_delta_r": 0.157,
+        "perm_p": 0.3027,
+        "n_perm": 1000
+      },
+      {
+        "pair": "SIGMAR1-MTR",
+        "r_ctrl": 0.175,
+        "r_ptsd": 0.302,
+        "preservation_pct": 173.0,
+        "abs_delta_r": 0.128,
+        "perm_p": 0.4086,
+        "n_perm": 1000
+      }
+    ],
+    "_done": true
+  }
+}

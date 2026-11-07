@@ -1,0 +1,333 @@
+{
+  "n_common": 7391,
+  "raw_concordance": {
+    "WTC_vs_Military": {
+      "spearman": 0.121,
+      "perm_p": 0.002
+    },
+    "WTC_vs_Comorbid": {
+      "spearman": -0.002,
+      "perm_p": 0.8463
+    },
+    "Military_vs_Comorbid": {
+      "spearman": -0.03,
+      "perm_p": 0.008
+    }
+  },
+  "celltype_adjusted_concordance": {
+    "WTC_vs_Military": {
+      "spearman": -0.014,
+      "perm_p": 0.2295
+    },
+    "WTC_vs_Comorbid": {
+      "spearman": 0.013,
+      "perm_p": 0.2794
+    },
+    "Military_vs_Comorbid": {
+      "spearman": 0.044,
+      "perm_p": 0.002
+    }
+  },
+  "top60_reproducibly_reorganized": [
+    {
+      "gene": "UBE2M",
+      "mean_pct_rank": 0.986,
+      "min_pct_rank": 0.976
+    },
+    {
+      "gene": "MFN2",
+      "mean_pct_rank": 0.963,
+      "min_pct_rank": 0.906
+    },
+    {
+      "gene": "GDE1",
+      "mean_pct_rank": 0.961,
+      "min_pct_rank": 0.927
+    },
+    {
+      "gene": "PPP3R1",
+      "mean_pct_rank": 0.955,
+      "min_pct_rank": 0.881
+    },
+    {
+      "gene": "HDGF",
+      "mean_pct_rank": 0.953,
+      "min_pct_rank": 0.873
+    },
+    {
+      "gene": "PROS1",
+      "mean_pct_rank": 0.953,
+      "min_pct_rank": 0.949
+    },
+    {
+      "gene": "LRP10",
+      "mean_pct_rank": 0.953,
+      "min_pct_rank": 0.94
+    },
+    {
+      "gene": "XK",
+      "mean_pct_rank": 0.952,
+      "min_pct_rank": 0.927
+    },
+    {
+      "gene": "GRB10",
+      "mean_pct_rank": 0.951,
+      "min_pct_rank": 0.931
+    },
+    {
+      "gene": "GMPR",
+      "mean_pct_rank": 0.949,
+      "min_pct_rank": 0.919
+    },
+    {
+      "gene": "TFDP1",
+      "mean_pct_rank": 0.945,
+      "min_pct_rank": 0.938
+    },
+    {
+      "gene": "EIF2AK1",
+      "mean_pct_rank": 0.941,
+      "min_pct_rank": 0.878
+    },
+    {
+      "gene": "TREML3P",
+      "mean_pct_rank": 0.941,
+      "min_pct_rank": 0.863
+    },
+    {
+      "gene": "TRAPPC1",
+      "mean_pct_rank": 0.941,
+      "min_pct_rank": 0.908
+    },
+    {
+      "gene": "CLEC4E",
+      "mean_pct_rank": 0.939,
+      "min_pct_rank": 0.871
+    },
+    {
+      "gene": "CDKN2D",
+      "mean_pct_rank": 0.937,
+      "min_pct_rank": 0.826
+    },
+    {
+      "gene": "CA1",
+      "mean_pct_rank": 0.935,
+      "min_pct_rank": 0.856
+    },
+    {
+      "gene": "DSC2",
+      "mean_pct_rank": 0.935,
+      "min_pct_rank": 0.875
+    },
+    {
+      "gene": "IGSF6",
+      "mean_pct_rank": 0.934,
+      "min_pct_rank": 0.885
+    },
+    {
+      "gene": "CHP1",
+      "mean_pct_rank": 0.933,
+      "min_pct_rank": 0.892
+    },
+    {
+      "gene": "MBOAT2",
+      "mean_pct_rank": 0.928,
+      "min_pct_rank": 0.861
+    },
+    {
+      "gene": "STXBP2",
+      "mean_pct_rank": 0.924,
+      "min_pct_rank": 0.883
+    },
+    {
+      "gene": "WDR26",
+      "mean_pct_rank": 0.924,
+      "min_pct_rank": 0.812
+    },
+    {
+      "gene": "GPR146",
+      "mean_pct_rank": 0.924,
+      "min_pct_rank": 0.919
+    },
+    {
+      "gene": "TMEM86B",
+      "mean_pct_rank": 0.922,
+      "min_pct_rank": 0.793
+    },
+    {
+      "gene": "DPM2",
+      "mean_pct_rank": 0.921,
+      "min_pct_rank": 0.869
+    },
+    {
+      "gene": "IP6K1",
+      "mean_pct_rank": 0.921,
+      "min_pct_rank": 0.887
+    },
+    {
+      "gene": "ALAS2",
+      "mean_pct_rank": 0.92,
+      "min_pct_rank": 0.784
+    },
+    {
+      "gene": "SLC1A5",
+      "mean_pct_rank": 0.92,
+      "min_pct_rank": 0.881
+    },
+    {
+      "gene": "SLC38A5",
+      "mean_pct_rank": 0.918,
+      "min_pct_rank": 0.871
+    },
+    {
+      "gene": "SLC22A4",
+      "mean_pct_rank": 0.917,
+      "min_pct_rank": 0.873
+    },
+    {
+      "gene": "ADAM17",
+      "mean_pct_rank": 0.916,
+      "min_pct_rank": 0.846
+    },
+    {
+      "gene": "SELENBP1",
+      "mean_pct_rank": 0.916,
+      "min_pct_rank": 0.9
+    },
+    {
+      "gene": "RALBP1",
+      "mean_pct_rank": 0.916,
+      "min_pct_rank": 0.841
+    },
+    {
+      "gene": "JUND",
+      "mean_pct_rank": 0.913,
+      "min_pct_rank": 0.782
+    },
+    {
+      "gene": "TFE3",
+      "mean_pct_rank": 0.913,
+      "min_pct_rank": 0.831
+    },
+    {
+      "gene": "METTL9",
+      "mean_pct_rank": 0.911,
+      "min_pct_rank": 0.827
+    },
+    {
+      "gene": "G6PD",
+      "mean_pct_rank": 0.909,
+      "min_pct_rank": 0.86
+    },
+    {
+      "gene": "SPTLC2",
+      "mean_pct_rank": 0.909,
+      "min_pct_rank": 0.809
+    },
+    {
+      "gene": "MAF1",
+      "mean_pct_rank": 0.907,
+      "min_pct_rank": 0.848
+    },
+    {
+      "gene": "RNF144B",
+      "mean_pct_rank": 0.907,
+      "min_pct_rank": 0.791
+    },
+    {
+      "gene": "OSBPL2",
+      "mean_pct_rank": 0.907,
+      "min_pct_rank": 0.881
+    },
+    {
+      "gene": "NCOA4",
+      "mean_pct_rank": 0.907,
+      "min_pct_rank": 0.834
+    },
+    {
+      "gene": "RNF123",
+      "mean_pct_rank": 0.906,
+      "min_pct_rank": 0.832
+    },
+    {
+      "gene": "SIAH2",
+      "mean_pct_rank": 0.906,
+      "min_pct_rank": 0.862
+    },
+    {
+      "gene": "RBP7",
+      "mean_pct_rank": 0.905,
+      "min_pct_rank": 0.723
+    },
+    {
+      "gene": "TSTA3",
+      "mean_pct_rank": 0.904,
+      "min_pct_rank": 0.846
+    },
+    {
+      "gene": "ANK1",
+      "mean_pct_rank": 0.904,
+      "min_pct_rank": 0.788
+    },
+    {
+      "gene": "MYLK",
+      "mean_pct_rank": 0.904,
+      "min_pct_rank": 0.724
+    },
+    {
+      "gene": "UBAP1",
+      "mean_pct_rank": 0.9,
+      "min_pct_rank": 0.765
+    },
+    {
+      "gene": "PDGFA",
+      "mean_pct_rank": 0.899,
+      "min_pct_rank": 0.769
+    },
+    {
+      "gene": "ST3GAL4",
+      "mean_pct_rank": 0.899,
+      "min_pct_rank": 0.878
+    },
+    {
+      "gene": "TM6SF1",
+      "mean_pct_rank": 0.897,
+      "min_pct_rank": 0.733
+    },
+    {
+      "gene": "ZNF615",
+      "mean_pct_rank": 0.896,
+      "min_pct_rank": 0.736
+    },
+    {
+      "gene": "CDC34",
+      "mean_pct_rank": 0.894,
+      "min_pct_rank": 0.71
+    },
+    {
+      "gene": "RHOG",
+      "mean_pct_rank": 0.894,
+      "min_pct_rank": 0.853
+    },
+    {
+      "gene": "SPTB",
+      "mean_pct_rank": 0.893,
+      "min_pct_rank": 0.755
+    },
+    {
+      "gene": "DAPK2",
+      "mean_pct_rank": 0.893,
+      "min_pct_rank": 0.765
+    },
+    {
+      "gene": "TNS1",
+      "mean_pct_rank": 0.892,
+      "min_pct_rank": 0.848
+    },
+    {
+      "gene": "ARG1",
+      "mean_pct_rank": 0.892,
+      "min_pct_rank": 0.79
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "gse": "GSE81761",
+  "n_genes": 8000,
+  "thr": 0.2,
+  "n_perm": 200,
+  "n_fdr_sig_genes": 0,
+  "top50": [
+    {
+      "gene": "LOC105369595",
+      "flip_partners": 3679,
+      "n_partners_ge_thr": 3839,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "MZT2B",
+      "flip_partners": 3155,
+      "n_partners_ge_thr": 3569,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "GUSBP11",
+      "flip_partners": 2760,
+      "n_partners_ge_thr": 3145,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "ZC3H7B",
+      "flip_partners": 2435,
+      "n_partners_ge_thr": 2953,
+      "perm_p": 0.00995,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "HGD",
+      "flip_partners": 2389,
+      "n_partners_ge_thr": 2817,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "CLEC1B",
+      "flip_partners": 2371,
+      "n_partners_ge_thr": 2656,
+      "perm_p": 0.01493,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "TMEM40",
+      "flip_partners": 2366,
+      "n_partners_ge_thr": 2735,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "SPTA1",
+      "flip_partners": 2345,
+      "n_partners_ge_thr": 2770,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "CD8A",
+      "flip_partners": 2315,
+      "n_partners_ge_thr": 2582,
+      "perm_p": 0.00995,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "MZB1",
+      "flip_partners": 2222,
+      "n_partners_ge_thr": 2386,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "SPN",
+      "flip_partners": 2146,
+      "n_partners_ge_thr": 2459,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "PRDX5",
+      "flip_partners": 2077,
+      "n_partners_ge_thr": 2432,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "IGLL3P",
+      "flip_partners": 1989,
+      "n_partners_ge_thr": 2329,
+      "perm_p": 0.00995,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "IRX3",
+      "flip_partners": 1883,
+      "n_partners_ge_thr": 2077,
+      "perm_p": 0.00995,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "FUT7",
+      "flip_partners": 1807,
+      "n_partners_ge_thr": 2566,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "GTF2H3",
+      "flip_partners": 1794,
+      "n_partners_ge_thr": 2236,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "SPOCK2",
+      "flip_partners": 1779,
+      "n_partners_ge_thr": 2389,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "LOC102724250",
+      "flip_partners": 1729,
+      "n_partners_ge_thr": 2240,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "HIST1H2AE",
+      "flip_partners": 1652,
+      "n_partners_ge_thr": 1993,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "MTURN",
+      "flip_partners": 1609,
+      "n_partners_ge_thr": 2117,
+      "perm_p": 0.02488,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "SLC12A7",
+      "flip_partners": 1565,
+      "n_partners_ge_thr": 1704,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "TRIM14",
+      "flip_partners": 1530,
+      "n_partners_ge_thr": 1894,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "AGAP9",
+      "flip_partners": 1469,
+      "n_partners_ge_thr": 2044,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "LOC100996919",
+      "flip_partners": 1431,
+      "n_partners_ge_thr": 1681,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "ZNF160",
+      "flip_partners": 1417,
+      "n_partners_ge_thr": 1919,
+      "perm_p": 0.01493,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "RAMP2-AS1",
+      "flip_partners": 1351,
+      "n_partners_ge_thr": 1609,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "FES",
+      "flip_partners": 1269,
+      "n_partners_ge_thr": 1929,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "RNF182",
+      "flip_partners": 1264,
+      "n_partners_ge_thr": 1475,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "SLX4IP",
+      "flip_partners": 1192,
+      "n_partners_ge_thr": 1899,
+      "perm_p": 0.00995,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "LOC105371920",
+      "flip_partners": 1179,
+      "n_partners_ge_thr": 1562,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "PARVB",
+      "flip_partners": 1165,
+      "n_partners_ge_thr": 1883,
+      "perm_p": 0.01493,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "SELP",
+      "flip_partners": 1087,
+      "n_partners_ge_thr": 1692,
+      "perm_p": 0.0199,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "LTBP1",
+      "flip_partners": 1060,
+      "n_partners_ge_thr": 1604,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "C19ORF33",
+      "flip_partners": 1022,
+      "n_partners_ge_thr": 1282,
+      "perm_p": 0.01493,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "MARC1",
+      "flip_partners": 1014,
+      "n_partners_ge_thr": 2197,
+      "perm_p": 0.00995,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "ZNF609",
+      "flip_partners": 993,
+      "n_partners_ge_thr": 1481,
+      "perm_p": 0.00498,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "HIST2H2BE",
+      "flip_partners": 971,
+      "n_partners_ge_thr": 1806,
+      "perm_p": 0.00995,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "FBXW12",
+      "flip_partners": 968,
+      "n_partners_ge_thr": 1577,
+      "perm_p": 0.01493,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "ZDHHC2",
+      "flip_partners": 967,
+      "n_partners_ge_thr": 1383,
+      "perm_p": 0.0199,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "HAUS2",
+      "flip_partners": 960,
+      "n_partners_ge_thr": 1634,
+      "perm_p": 0.00995,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "RNF19B",
+      "flip_partners": 941,
+      "n_partners_ge_thr": 1790,
+      "perm_p": 0.0199,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "LOC100272216",
+      "flip_partners": 928,
+      "n_partners_ge_thr": 1289,
+      "perm_p": 0.00995,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "P2RX1",
+      "flip_partners": 925,
+      "n_partners_ge_thr": 1506,
+      "perm_p": 0.00995,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "CEP104",
+      "flip_partners": 894,
+      "n_partners_ge_thr": 1520,
+      "perm_p": 0.00995,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "LOC285178",
+      "flip_partners": 874,
+      "n_partners_ge_thr": 1691,
+      "perm_p": 0.01493,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "GTF2IRD2",
+      "flip_partners": 873,
+      "n_partners_ge_thr": 1502,
+      "perm_p": 0.00995,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "ECHDC3",
+      "flip_partners": 862,
+      "n_partners_ge_thr": 1804,
+      "perm_p": 0.0199,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "HIST1H4H",
+      "flip_partners": 855,
+      "n_partners_ge_thr": 1576,
+      "perm_p": 0.00995,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "HRASLS",
+      "flip_partners": 850,
+      "n_partners_ge_thr": 1499,
+      "perm_p": 0.02488,
+      "fdr": 0.14234
+    },
+    {
+      "gene": "UBXN2A",
+      "flip_partners": 842,
+      "n_partners_ge_thr": 1528,
+      "perm_p": 0.00995,
+      "fdr": 0.14234
+    }
+  ],
+  "all_sig": []
+}
