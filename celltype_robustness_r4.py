@@ -314,7 +314,7 @@ def main():
 
     payload = {
         "gse": GSE,
-        "cohort": "Military veterans (Breen et al. 2015)",
+        "cohort": "Military service members, baseline samples (Rusch et al. 2019)",
         "n_genes": len(genes),
         "n_control": int(n_ctrl),
         "n_ptsd": int(X.shape[1] - n_ctrl),

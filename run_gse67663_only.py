@@ -29,7 +29,7 @@ import seaborn as sns
 warnings.filterwarnings('ignore')
 
 # Import functions from main pipeline
-sys.path.insert(0, r'G:\My Drive\inner_architecture_research\PTSD_WJ_multi_cohort')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ptsd_wj_multi_cohort_pipeline import (
     download_file, parse_series_matrix, classify_ptsd_groups,
     parse_geo_annotation, collapse_probes_to_genes,

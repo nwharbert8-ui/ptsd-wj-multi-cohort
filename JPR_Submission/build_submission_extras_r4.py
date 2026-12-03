@@ -13,8 +13,8 @@ Description:
     so they match by construction rather than by discipline. Run it after
     build_manuscript_r4.py.
 
-    Table 1, Table 2 and Supplementary Table S3 are unchanged from R3 and are not rebuilt.
-    Supplementary Tables S1, S2, S4 and S5 are built by their own R4 scripts.
+    Table 1, Table 2 and Supplementary Table S3 are built by build_main_tables_r4.py.
+    Supplementary Tables S1, S2, S4, S5 and S6 are built by their own R4 scripts.
 
 Dependencies: python-docx
 Input:  Manuscript_R4.docx
@@ -30,6 +30,9 @@ from docx.shared import Pt, Inches
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import r4_numbers as N   # cover-letter numbers are read from the result files
+
 SRC = os.path.join(HERE, "Manuscript_R4.docx")
 if not os.path.exists(SRC):
     sys.exit("Manuscript_R4.docx not found; run build_manuscript_r4.py first")
@@ -136,22 +139,41 @@ for t in [
     "elevated into the abstract, a dedicated results subsection, and the discussion.",
 
     "Reviewer 2's request for the marker panel's provenance led to the largest addition. "
-    "The panel is now listed in full, its provenance is stated honestly, and because it "
-    "was assembled for this study rather than taken from a published signature matrix, we "
-    "removed the conclusion's dependence on it: the directional test was recomputed under "
-    "eleven further adjustments, including four that use no marker genes at all. The "
-    "compositional attribution holds throughout. That request produced a materially "
-    "stronger result than the one it questioned, and we are grateful for it.",
+    "The panel is now listed in full and its provenance is stated plainly: it was "
+    "assembled for this study and was not taken from a published signature matrix. For "
+    "the directional test we therefore replaced it as the primary adjustment with the "
+    "published Human Protein Atlas blood lineage panel, and repeated the test under "
+    "twelve adjustments in all. Under both marker panels the one directional signal is no "
+    f"longer significant. {N.words(len(N.SIG_ADJ)).capitalize()} of the twelve "
+    "adjustments, including three of the four that use no marker genes, leave it "
+    "significant. We "
+    "report that plainly, and the conclusion is narrowed accordingly: the signal is "
+    "consistent with leukocyte composition under marker-based adjustment and is not "
+    "resolved. That request produced a more specific and more cautious result than the "
+    "one it questioned, and we are grateful for it.",
 
-    "We also report two corrections that neither reviewer raised and that we initiated "
-    "ourselves. The generative AI declaration has been replaced, because its previous "
-    "wording understated the drafting assistance actually used; the revised declaration "
-    "gives a complete account of the author-directed, AI-assisted workflow and of what the "
-    "author alone is responsible for. Separately, four supplementary strata carried "
-    "p-values computed on too few events to support inference, the clearest being a "
-    "stratum holding 34,311,015 gene pairs and 9 flipped pairs that was displayed as "
-    "0.0000% with p = 0.003. All tables now report event counts and withhold the statistic "
-    "where it cannot be supported. The main conclusions are unaffected.",
+    "I must also draw your attention to a correction that neither reviewer raised and "
+    "that I found while re-verifying every input for this revision. The military dataset "
+    f"(GSE81761) is {N.RM['n_arrays']} arrays from {N.RM['n_subjects']} service members, "
+    "with follow-up samples from the same people, and every earlier version of the "
+    "manuscript treated those arrays as independent participants. I corrected the unit of "
+    f"analysis to one baseline sample per subject ({N.N_CTRL[N.MIL]} controls, "
+    f"{N.N_PTSD[N.MIL]} PTSD) and recomputed every result for that cohort. The numbers for "
+    "that cohort have changed throughout. The main reading of the paper is unchanged, but "
+    "two statements are weaker: the military cohort's overall index is now nominally "
+    f"different from its null (p = {N.WJ[N.MIL]['perm_p']:.3f}, uncorrected), and sign "
+    f"preservation among meaningful correlations is at least {N.SIGN_KEPT_MIN:.1f}%, not "
+    "over 99%, in every cohort. A sensitivity analysis on all arrays with labels "
+    "permuted by subject gives the same directional result. The response letter sets out "
+    "old and new values side by side. If you judge that this correction warrants a "
+    "further look by the reviewers, I would welcome it.",
+
+    "The same pass corrected two dataset attributions and three reference entries, each "
+    "verified against PubMed and listed in the response letter. Two further corrections "
+    "were also author-initiated. The generative AI declaration has been replaced, because "
+    "its previous wording understated the drafting assistance actually used. Separately, "
+    "supplementary strata that carried p-values computed on too few events to support "
+    "inference now report event counts and withhold the statistic.",
 
     "Reviewer 2 also noted that the writing was hard to read. We have not argued the point. "
     "The manuscript has been rewritten with shorter sentences and the Methods split so that "

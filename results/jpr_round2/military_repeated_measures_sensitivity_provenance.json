@@ -1,0 +1,14 @@
+{
+  "methodology": "WJ-native",
+  "fundamental_unit": "individual gene (probe-collapsed gene symbol)",
+  "pairwise_matrix": "full, no pre-filtering beyond variance-based gene cap",
+  "correlation_method": "Spearman",
+  "fdr_scope": "not applicable; permutation inference on stratified rates",
+  "domain_conventional_methods": "none",
+  "random_seed": 42,
+  "pipeline_file": "military_repeated_measures_sensitivity_r4.py",
+  "execution_date": "2026-12-02",
+  "wj_compliance_status": "PASS",
+  "null_model": "subject-level label permutation; the replication unit is the subject, not the array",
+  "note": "Direct stratified pair-level sign-flip rate (Layer 2I). Strata with fewer than 100 flipped pairs carry no p-value (Hard-Stop #18)."
+}

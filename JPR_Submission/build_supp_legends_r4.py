@@ -76,18 +76,21 @@ LEGENDS = [
     ("Table S3.",
      "Cross-cohort reproducibility of per-gene magnitude reorganization. Spearman "
      "correlation of per-gene reorganization profiles between cohorts on the common gene "
-     "set, with a gene-label permutation null, before and after cell-type adjustment. "
-     "Concordance is near zero, indicating that the magnitude reorganization is "
-     "cohort-specific and that what replicates across cohorts is the mode of "
-     "reorganization rather than the identity of the genes involved."),
+     "set, with a gene-label permutation null, before and after cell-type adjustment "
+     "with the study-assembled marker panel. "
+     "Correlations are at most 0.052, so the magnitude reorganization is "
+     "cohort-specific and what replicates across cohorts is the mode of "
+     "reorganization, not the identity of the genes involved."),
     ("Table S4.",
      "Leukocyte panels used for cell-type adjustment. The primary adjustment uses the "
      "lineage-enriched classification of the Human Protein Atlas Blood Atlas, whose "
-     "per-lineage coverage on the military cohort platform, selection rule, retrieval date "
+     "per-lineage coverage in the military cohort, selection rule, retrieval date "
      "and source archive checksum are stated; its full gene list is in the analysis "
-     "repository. The table lists the 36 marker genes of a second, independently "
-     "partitioned panel assembled for this study and reported as a robustness check, with "
-     "the number of each population's markers present on that platform."),
+     "repository. The table lists the 38 marker genes of a second, independently "
+     "partitioned panel assembled for this study, with the number of each population's "
+     "markers present on that platform (37 in total). That panel is a robustness check for "
+     "the directional test and is the panel behind the three-cohort adjusted values in "
+     "Table 1 and Supplementary Table S3. It is not validated against sorted-cell data."),
     ("Table S5.",
      "Sensitivity of the military-cohort directional result to the choice of adjustment. "
      "The sign-inversion test repeated under thirteen configurations: the unadjusted "
@@ -97,7 +100,15 @@ LEGENDS = [
      "matrix. Each p cell is the within-condition permutation p-value at that stratum. "
      "Pair and flipped-pair counts are given at minimum absolute r of 0.2 because every "
      "adjustment recomputes the correlations that define the strata, so each row covers a "
-     "different population of pairs and only each row's own p-value is interpretable."),
+     "different population of pairs and only each row's own p-value is interpretable. The "
+     "unstratified column is the exception, since every row there covers the same pairs."),
+    ("Table S6.",
+     "Military-cohort sign inversion on all arrays, with labels permuted by subject. A "
+     "sensitivity analysis for the choice of one baseline sample per subject. All 109 "
+     "arrays from the 67 service members are used, and the null permutes diagnostic labels "
+     "by subject so that both arrays from one person always carry the same label. A second "
+     "p-value restricts the null to permutations whose group array counts are within two "
+     "of the observed counts."),
 ]
 
 moved = []
@@ -156,7 +167,7 @@ for label, text in LEGENDS:
 
 out = os.path.join(HERE, "Supplementary_Table_Legends.docx")
 doc.save(out)
-print(f"WROTE Supplementary_Table_Legends.docx ({len(LEGENDS)} legends, S1 to S5)")
+print(f"WROTE Supplementary_Table_Legends.docx ({len(LEGENDS)} legends, S1 to S6)")
 if moved:
     print(f"MOVED {len(moved)} superseded CSVs to "
           f"Supplementary_Tables/_superseded_original_submission/")

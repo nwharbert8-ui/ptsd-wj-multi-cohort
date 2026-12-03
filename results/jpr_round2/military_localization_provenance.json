@@ -1,0 +1,17 @@
+{
+  "methodology": "WJ-native",
+  "fundamental_unit": "individual gene (probe-collapsed gene symbol)",
+  "pairwise_matrix": "full among the variance-capped genes, no pair pre-selection",
+  "correlation_method": "Spearman",
+  "fdr_scope": "Benjamini-Hochberg across all 8000 tested genes",
+  "domain_conventional_methods": "none",
+  "random_seed": 42,
+  "pipeline_file": "localize_military_signal.py",
+  "execution_date": "2026-12-02",
+  "wj_compliance_status": "PASS",
+  "n_perm": 1000,
+  "gene_cap": 8000,
+  "min_abs_r": 0.2,
+  "null_model": "label permutation with group sizes preserved; the cohort holds one baseline sample per subject, so the sample is the subject",
+  "note": "Per-gene count of sign-flipped partners at minimum |r| >= 0.2 against a label-permutation null. No weighted Jaccard index is computed here; the unsigned and shifted indices are in military_wj_permutation_provenance.json."
+}

@@ -4,7 +4,7 @@
   "correlation_method": "Spearman",
   "random_seed": 42,
   "pipeline_file": "celltype_hpa_r4.py",
-  "execution_date": "2026-11-07",
+  "execution_date": "2026-12-02",
   "panel_source": "Uhlen, M., Karlsson, M.J., Zhong, W., et al., 2019. A genome-wide transcriptomic analysis of protein-coding genes in human blood cells. Science 366, eaax9198. doi: 10.1126/science.aax9198",
   "panel_md5": "d96f6f3505024f27586ebdb8bb2bd337",
   "null_model": "label permutation, group sizes preserved, label-blind adjustment applied before permutation",

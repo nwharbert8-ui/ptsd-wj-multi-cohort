@@ -1,0 +1,13 @@
+{
+  "methodology": "WJ-native",
+  "fundamental_unit": "individual gene (probe-collapsed gene symbol)",
+  "pairwise_matrix": "full; computed by the source pipelines",
+  "correlation_method": "Spearman",
+  "fdr_scope": "not applicable; one global index per cohort, label permutation",
+  "domain_conventional_methods": "none",
+  "random_seed": 42,
+  "pipeline_file": "export_wj_permutation_summary.py",
+  "execution_date": "2026-12-02",
+  "wj_compliance_status": "PASS",
+  "note": "Export only; no statistic is computed here. Sources: results/comprehensive_summary.json (GSE97356, GSE67663) and results/jpr_revision/military_wj_permutation.json (GSE81761)."
+}

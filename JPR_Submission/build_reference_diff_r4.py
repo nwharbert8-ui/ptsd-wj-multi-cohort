@@ -58,14 +58,49 @@ VERIFIED = {
               "article number eaax9198 is the publisher's canonical pagination. Source of "
               "the lineage-enriched panel used for the primary cell-type adjustment",
               "YES"),
+    # Added 2026-12-02 during the dataset-attribution and reference re-verification.
+    "Rusch": ("Brain Behav. Immun. 80, 904 to 908", "10.1016/j.bbi.2019.04.039",
+              "PubMed 31039430 (title, authors, journal, volume, pages). Source "
+              "publication of GSE81761 per the GEO record; replaces the earlier "
+              "misattribution of that dataset to Breen et al. 2015", "YES"),
+    "Wingo": ("Nat. Commun. 6, 10106", "10.1038/ncomms10106",
+              "PubMed 26632874 (title, authors, journal, volume, article number). Source "
+              "publication of GSE67663 per the GEO record; the dataset previously carried "
+              "no citation", "YES"),
+    "Kuan": ("Transl. Psychiatry 11, 310", "10.1038/s41398-021-01431-6",
+             "PubMed 34031375 (title, authors, journal, volume, article number). This is "
+             "the paper R3 listed under 'Yang, X., Kuan, P.F., Engel, S.'; PubMed gives "
+             "the author order as Kuan, Yang, Ren, so the entry is re-keyed, not a new "
+             "source", "YES"),
 }
+# References present in R3 whose entry was WRONG and is corrected in R4. Each was checked
+# against PubMed on 2026-12-02. R3's own verification file had marked these as verified
+# without a PubMed check, which is how the errors survived; see inference_lessons.md.
+CORRECTED = {
+    "Schmidt": ("10.1016/j.tips.2019.07.006", "PubMed 31387763",
+                "CORRECTED ENTRY. R3 listed 'Schmidt, H.R., Bhatt, D.K., 2019. Structural "
+                "basis of the endoplasmic reticulum chaperone sigma-1 receptor', which does "
+                "not exist. The article at Trends Pharmacol. Sci. 40, 636 to 654 is Schmidt "
+                "and Kruse, 'The molecular function of sigma receptors: past, present, and "
+                "future'. Same journal, volume and pages; author and title corrected"),
+    "Breen": ("10.1038/npp.2017.220", "PubMed 28925389",
+              "CORRECTED ENTRY (Breen 2018). R3 gave the second and third authors as "
+              "'Tyber, K.A., Hawn, S.E.'; PubMed gives Tylee, D.S., Maihofer, A.X. DOI "
+              "added. Breen 2015 is unchanged"),
+}
+# Entries that disappear from the list because they were re-keyed, not removed.
+REKEYED = {"Yang": "re-keyed as Kuan 2021 after PubMed gave the correct author order; "
+                   "the source is retained"}
 # Identifiers added to references that were already present (no new source introduced).
 DOI_ADDED = {
     "Newman": ("10.1038/nmeth.3337", "PubMed 25822800",
                "DOI added to an existing reference; source unchanged"),
     "McKenzie": ("10.1186/s12918-016-0349-1", "PubMed 27846853",
                  "DOI already verified at R3; PubMed ID confirmed"),
+    "Kuan": ("10.1038/s41398-017-0050-1", "PubMed 29249826",
+             "Kuan 2017: DOI added to an existing reference; source unchanged"),
 }
+DOI_ADDED.update({k: v for k, v in CORRECTED.items()})
 PROTECTED = {"Yehuda": "handling editor Marcus Ising is a co-author (Rule 3)"}
 
 
@@ -133,6 +168,10 @@ if dropped:
         surname = k.rsplit(" ", 1)[0]
         if surname in PROTECTED:
             flag = f"  **PROTECTED REFERENCE DROPPED: {PROTECTED[surname]}**"
+        elif surname in REKEYED:
+            flag = f"  ({REKEYED[surname]})"
+        else:
+            flag = "  **UNEXPLAINED DROP, RESOLVE BEFORE SUBMISSION**"
         L.append(f"- {k}{flag}")
 else:
     L.append("None. No reference present in R3 is absent from R4.")
@@ -160,6 +199,8 @@ for surname, why in PROTECTED.items():
 L.append("")
 
 problems = [k for k in added if k.rsplit(" ", 1)[0] not in VERIFIED]
+problems += [f"unexplained drop: {k}" for k in dropped
+             if k.rsplit(" ", 1)[0] not in REKEYED]
 protected_lost = [s for s in PROTECTED if not any(k.startswith(s) for k in new_map)]
 L.append("## Result")
 if not problems and not protected_lost:
@@ -193,9 +234,20 @@ V.append("|---|---|---|")
 for surname, (doi, pm, _) in DOI_ADDED.items():
     V.append(f"| {surname} | {doi} | {pm} |")
 V.append("")
+V.append("Entries present in R3 that were wrong and are corrected in R4:")
+V.append("")
+V.append("| Reference | DOI | Source checked | Correction |")
+V.append("|---|---|---|---|")
+for surname, (doi, pm, note) in CORRECTED.items():
+    V.append(f"| {surname} | {doi} | {pm} | {note} |")
+V.append("")
+V.append("Dataset attributions checked against the GEO record on 2026-12-02: GSE97356 "
+         "(Kuan et al. 2017, 2021), GSE81761 (Rusch et al. 2019; previously misattributed "
+         "to Breen et al. 2015), GSE67663 (Wingo et al. 2015; previously uncited).")
+V.append("")
 V.append("## Outstanding at upload")
-V.append("- Confirm the GitHub repository and release tag load, and that the Zenodo DOI "
-         "in the Data Availability statement resolves.")
+V.append("- Confirm the GitHub repository and the release tag named in the Data "
+         "Availability statement both load. No Zenodo DOI is cited.")
 V.append("- Spot-check two carried-over DOIs as a final sanity pass.")
 V.append("")
 V.append("No fabricated or unresolvable references detected.")

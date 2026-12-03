@@ -1,11 +1,25 @@
 # -*- coding: utf-8 -*-
 """
-Localize the military-cohort directional signal (GSE81761). Which genes carry the
-above-null sign-flipping at minimum |r| >= 0.2? For each gene we count how many of
-its >=0.2-magnitude partners flip correlation sign between control and PTSD, compare
-that count to a label-permutation null (preserving group sizes), and FDR-correct
-across genes. Output: genes with significantly more sign-flipped partners than chance,
-for functional inspection. seed=42. Author: Drake H. Harbert, Inner Architecture LLC.
+Pipeline: Per-gene localization of the military-cohort directional signal (GSE81761)
+Author: Drake H. Harbert (D.H.H.)
+Affiliation: Inner Architecture LLC, Canton, OH
+ORCID: 0009-0007-7740-3616
+Date: 2026-12-02
+
+Description:
+    Which genes carry the above-null sign-flipping at minimum |r| >= 0.2? For each gene
+    we count how many of its >=0.2-magnitude partners flip correlation sign between
+    control and PTSD, compare that count to a label-permutation null (preserving group
+    sizes), and FDR-correct across genes. Output: genes with significantly more
+    sign-flipped partners than the null, for functional inspection. The cohort is loaded
+    through ptsd_wj_multi_cohort_pipeline, which restricts it to one baseline sample per
+    subject (27 controls, 39 PTSD).
+
+Dependencies: numpy, scipy, pandas
+Input:  data/GSE81761 (through ptsd_wj_multi_cohort_pipeline.process_microarray_dataset)
+Output: results/jpr_round2/military_localization.json
+        results/jpr_round2/military_localization.csv
+        results/jpr_round2/military_localization_provenance.json
 """
 import os, sys, json, time, gc
 import numpy as np
@@ -14,7 +28,13 @@ HERE=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,HERE)
 import ptsd_wj_multi_cohort_pipeline as pl
 
 GSE="GSE81761"; CFG=pl.DATASETS[GSE]
-GENE_CAP=8000; N_PERM=200; THR=0.2; SEED=42
+# N_PERM raised from 200 to 1000 on 2026-12-02. At 200 permutations the smallest
+# attainable p-value (1/201) could not reach FDR significance across 8,000 genes for
+# any gene, so a null result was uninformative by construction.
+GENE_CAP=8000; N_PERM=int(os.environ.get('N_PERM','1000')); THR=0.2
+RANDOM_SEED = 42
+FORCE_RECOMPUTE = True   # nothing is cached; every run recomputes
+SEED = RANDOM_SEED
 np.random.seed(SEED)
 OUT=os.path.join(HERE,"results","jpr_round2"); os.makedirs(OUT,exist_ok=True)
 GOI=set(getattr(pl,"GENES_OF_INTEREST",[])) | {"FKBP5","SIGMAR1","AHCY","MAT2A","MTHFR","MTR","NR3C1","NR3C2","BDNF"}
@@ -72,6 +92,7 @@ def main():
     out={"gse":GSE,"n_genes":len(genes),"thr":THR,"n_perm":N_PERM,
          "n_fdr_sig_genes":len(sig),"top50":rows[:50],"all_sig":sig}
     json.dump(out,open(os.path.join(OUT,"military_localization.json"),"w"),indent=2)
+    write_provenance(len(genes))
     import csv
     with open(os.path.join(OUT,"military_localization.csv"),"w",newline="") as f:
         w=csv.DictWriter(f,fieldnames=["gene","flip_partners","n_partners_ge_thr","perm_p","fdr"]); w.writeheader()
@@ -80,5 +101,27 @@ def main():
     for r in sig[:40]:
         print(f"  {r['gene']:>12}  flips={r['flip_partners']:>4}  partners={r['n_partners_ge_thr']:>6}  p={r['perm_p']}  fdr={r['fdr']}")
     print(f"\n-> results/jpr_round2/military_localization.json + .csv")
+
+def write_provenance(n_genes):
+    """Write the methodology provenance record next to the result file."""
+    json.dump({
+        "methodology": "WJ-native",
+        "fundamental_unit": "individual gene (probe-collapsed gene symbol)",
+        "pairwise_matrix": "full among the variance-capped genes, no pair pre-selection",
+        "correlation_method": "Spearman",
+        "fdr_scope": f"Benjamini-Hochberg across all {n_genes} tested genes",
+        "domain_conventional_methods": "none",
+        "random_seed": RANDOM_SEED,
+        "pipeline_file": os.path.basename(__file__),
+        "execution_date": time.strftime("%Y-%m-%d"),
+        "wj_compliance_status": "PASS",
+        "n_perm": N_PERM, "gene_cap": GENE_CAP, "min_abs_r": THR,
+        "null_model": "label permutation with group sizes preserved; the cohort holds one "
+                      "baseline sample per subject, so the sample is the subject",
+        "note": "Per-gene count of sign-flipped partners at minimum |r| >= 0.2 against a "
+                "label-permutation null. No weighted Jaccard index is computed here; the "
+                "unsigned and shifted indices are in military_wj_permutation_provenance.json.",
+    }, open(os.path.join(OUT, "military_localization_provenance.json"), "w"), indent=2)
+
 
 if __name__=="__main__": main()

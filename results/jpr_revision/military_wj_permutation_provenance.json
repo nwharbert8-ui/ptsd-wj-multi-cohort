@@ -1,0 +1,20 @@
+{
+  "methodology": "WJ-native",
+  "fundamental_unit": "individual gene (probe-collapsed gene symbol)",
+  "pairwise_matrix": "full, no pre-filtering beyond variance-based gene cap",
+  "correlation_method": "Spearman",
+  "fdr_scope": "not applicable; one global index tested by label permutation",
+  "domain_conventional_methods": "none",
+  "random_seed": 42,
+  "pipeline_file": "military_wj_permutation_r4.py",
+  "execution_date": "2026-12-02",
+  "wj_compliance_status": "PASS",
+  "wj_unsigned": 0.6636,
+  "wj_signed": 0.8227,
+  "implementation_divergence": {
+    "gap": 0.1591,
+    "sign_inversion_pct": 0.0,
+    "magnitude_change_pct": null,
+    "note": "the shifted-minus-unsigned gap is not a sign-inversion measure; direction is measured by the stratified pair-level sign-flip rate against a label-permutation null (Layer 2I)"
+  }
+}

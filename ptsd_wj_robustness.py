@@ -36,7 +36,7 @@ warnings.filterwarnings('ignore')
 RANDOM_SEED = 42
 np.random.seed(RANDOM_SEED)
 
-BASE_DIR = r'G:\My Drive\inner_architecture_research\PTSD_WJ_multi_cohort'
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE_DIR, 'data')
 RESULTS_DIR = os.path.join(BASE_DIR, 'results')
 FIGURES_DIR = os.path.join(BASE_DIR, 'figures')

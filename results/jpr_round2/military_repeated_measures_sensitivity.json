@@ -1,0 +1,118 @@
+{
+  "gse": "GSE81761",
+  "analysis_unit": "all arrays (baseline and follow-up); labels permuted by subject",
+  "n_genes": 15000,
+  "n_arrays": 109,
+  "n_subjects": 67,
+  "n_control_subjects": 27,
+  "n_ptsd_subjects": 40,
+  "n_control_arrays": 47,
+  "n_ptsd_arrays": 62,
+  "n_subjects_with_two_arrays": 42,
+  "permuted_ptsd_array_count_range": [
+    60,
+    71
+  ],
+  "null_matching_check": {
+    "observed_ptsd_arrays": 62,
+    "permutations_within_two_arrays": 171,
+    "per_stratum": {
+      "0.0": {
+        "spearman_array_count_vs_null_rate": 0.1244,
+        "p_matched_array_count": 0.02907
+      },
+      "0.05": {
+        "spearman_array_count_vs_null_rate": 0.131,
+        "p_matched_array_count": 0.03488
+      },
+      "0.1": {
+        "spearman_array_count_vs_null_rate": 0.1362,
+        "p_matched_array_count": 0.02907
+      },
+      "0.2": {
+        "spearman_array_count_vs_null_rate": 0.1414,
+        "p_matched_array_count": 0.01163
+      },
+      "0.3": {
+        "spearman_array_count_vs_null_rate": 0.1604,
+        "p_matched_array_count": 0.01163
+      },
+      "0.5": {
+        "spearman_array_count_vs_null_rate": 0.1658
+      }
+    }
+  },
+  "n_perm": 400,
+  "random_seed": 42,
+  "thresholds": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "results": {
+    "0.0": {
+      "n_pairs": 112492500,
+      "n_flip": 12017886,
+      "obs_pct": 10.68328,
+      "null_mean_pct": 9.14408,
+      "null_sd_pct": 0.68311,
+      "excess_pct_points": 1.5392,
+      "p_obs_ge_null": 0.03242,
+      "underpowered": false
+    },
+    "0.05": {
+      "n_pairs": 101406972,
+      "n_flip": 6929467,
+      "obs_pct": 6.83332,
+      "null_mean_pct": 5.26192,
+      "null_sd_pct": 0.66176,
+      "excess_pct_points": 1.5714,
+      "p_obs_ge_null": 0.02993,
+      "underpowered": false
+    },
+    "0.1": {
+      "n_pairs": 92126618,
+      "n_flip": 3597798,
+      "obs_pct": 3.90528,
+      "null_mean_pct": 2.59057,
+      "null_sd_pct": 0.51381,
+      "excess_pct_points": 1.3147,
+      "p_obs_ge_null": 0.02743,
+      "underpowered": false
+    },
+    "0.2": {
+      "n_pairs": 77202782,
+      "n_flip": 670162,
+      "obs_pct": 0.86805,
+      "null_mean_pct": 0.37075,
+      "null_sd_pct": 0.15366,
+      "excess_pct_points": 0.49731,
+      "p_obs_ge_null": 0.01247,
+      "underpowered": false
+    },
+    "0.3": {
+      "n_pairs": 63930116,
+      "n_flip": 65035,
+      "obs_pct": 0.10173,
+      "null_mean_pct": 0.02418,
+      "null_sd_pct": 0.01886,
+      "excess_pct_points": 0.07755,
+      "p_obs_ge_null": 0.01496,
+      "underpowered": false
+    },
+    "0.5": {
+      "n_pairs": 34311015,
+      "n_flip": 9,
+      "obs_pct": 3e-05,
+      "null_mean_pct": 1e-05,
+      "null_sd_pct": 7e-05,
+      "excess_pct_points": 2e-05,
+      "p_obs_ge_null": null,
+      "underpowered": true
+    }
+  },
+  "runtime_minutes": 24.18
+}

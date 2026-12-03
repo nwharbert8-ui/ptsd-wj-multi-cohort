@@ -57,7 +57,7 @@ GENES_OF_INTEREST = ['FKBP5', 'SIGMAR1', 'AHCY', 'MAT2A', 'MTHFR', 'MTR',
                      'INMT', 'DDC', 'TPH1', 'TPH2']
 
 # Paths
-BASE_DIR = r'G:\My Drive\inner_architecture_research\PTSD_WJ_multi_cohort'
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))  # repo-relative, runs from any clone
 DATA_DIR = os.path.join(BASE_DIR, 'data')
 RESULTS_DIR = os.path.join(BASE_DIR, 'results')
 FIGURES_DIR = os.path.join(BASE_DIR, 'figures')
@@ -78,13 +78,24 @@ DATASETS = {
         'reference': 'Kuan et al., Transl Psychiatry 2017;7:e1297',
     },
     'GSE81761': {
-        'name': 'Military PTSD (Breen et al. 2015)',
+        'name': 'Military service members (Rusch et al. 2019)',
         'type': 'microarray',
+        # CORRECTED 2026-12-02. This series holds 109 arrays from 67 service members:
+        # 66 baseline samples plus 43 follow-up samples taken from the same people after
+        # 4 to 8 weeks of sleep treatment. Earlier runs used all 109 as if they were
+        # independent subjects, which they are not, and permuted labels sample by sample.
+        # The analysis unit is now one baseline sample per subject (27 controls, 39 PTSD),
+        # which is also the comparison the depositors define in the GEO record. The
+        # repeated-measures design is examined separately, with subject-level permutation,
+        # in military_repeated_measures_sensitivity_r4.py.
+        'sample_filter': ('timepoint', 'Baseline'),
         'matrix_url': 'https://ftp.ncbi.nlm.nih.gov/geo/series/GSE81nnn/GSE81761/matrix/GSE81761_series_matrix.txt.gz',
         'annot_url': 'https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz',
         'tissue': 'blood',
         'platform': 'Affymetrix HG-U133 Plus 2.0 (GPL570)',
-        'reference': 'Breen et al., Mol Psychiatry 2015',
+        # Source publication per the GEO record (PubMed 31039430). An earlier version of
+        # this file attributed the series to Breen et al. 2015, which is a different cohort.
+        'reference': 'Rusch et al., Brain Behav Immun 2019;80:904-908',
     },
     'GSE67663': {
         'name': 'PTSD + Depression Comorbidity',
@@ -93,7 +104,8 @@ DATASETS = {
         'annot_url': 'https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL6nnn/GPL6884/annot/GPL6884.annot.gz',
         'tissue': 'blood',
         'platform': 'Illumina HumanWG-6 v3.0 (GPL6884)',
-        'reference': 'Breen et al., 2015',
+        # Source publication per the GEO record (PubMed 26632874).
+        'reference': 'Wingo et al., Nat Commun 2015;6:10106',
     },
 }
 
@@ -773,6 +785,19 @@ def process_microarray_dataset(gse_id, config):
         return None
 
     log(f"  Expression matrix: {expr_df.shape[0]} probes x {expr_df.shape[1]} samples")
+
+    # Optional sample restriction, applied before group classification so that every
+    # downstream step (gene filter, correlation, permutation) sees the same samples.
+    sample_filter = config.get('sample_filter')
+    if sample_filter and meta_df is not None:
+        col, wanted = sample_filter
+        if col not in meta_df.columns:
+            log(f"  FAILED: sample_filter column '{col}' not in metadata for {gse_id}")
+            return None
+        n_before = len(meta_df)
+        keep = meta_df[col].astype(str).str.strip().str.lower() == wanted.lower()
+        meta_df = meta_df[keep].reset_index(drop=True)
+        log(f"  Sample filter {col} == '{wanted}': {n_before} -> {len(meta_df)} samples")
 
     # Classify groups
     meta_df = classify_ptsd_groups(meta_df)

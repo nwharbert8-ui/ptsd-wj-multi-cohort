@@ -51,7 +51,7 @@ SRCTAG = ("full gene set, 1,000 permutations" if "full" in SRC
           else "validation pass (4,000 genes, 200 permutations)")
 
 NAMES = {"GSE97356": "WTC responders (n = 324)",
-         "GSE81761": "Military veterans (n = 109)",
+         "GSE81761": "Military service members (n = 66)",
          "GSE67663": "PTSD + depression (n = 184)"}
 ORDER = ["GSE97356", "GSE81761", "GSE67663"]
 

@@ -13,7 +13,7 @@ import matplotlib.pyplot as plt
 import matplotlib.patches as mpatches
 import seaborn as sns
 
-BASE_DIR = r'G:\My Drive\inner_architecture_research\PTSD_WJ_multi_cohort'
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 RESULTS_DIR = os.path.join(BASE_DIR, 'results')
 FIGURES_DIR = os.path.join(BASE_DIR, 'figures')
 os.makedirs(FIGURES_DIR, exist_ok=True)

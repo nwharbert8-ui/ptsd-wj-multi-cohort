@@ -15,9 +15,9 @@ Description:
     cohort at minimum absolute r of 0.5, a stratum holding 34,311,015 pairs and 9 flipped
     pairs, and p = 1.000 for strata in the other two cohorts holding zero flipped pairs.
     A rate computed on a handful of events, or on none, cannot support inference regardless
-    of how many pairs the stratum contains. An excess column is also added, since the
-    observed rate minus its matched null is the quantity that is comparable across
-    conditions and adjustments.
+    of how many pairs the stratum contains. An excess column is also added. It is the
+    observed rate minus its matched null, and it is descriptive only: the interpretable
+    quantity in each row is its p-value against its own null.
 
 Dependencies: python-docx
 Input:  ../results/jpr_round2/round2_results_full.json
@@ -40,7 +40,7 @@ os.makedirs(OUTDIR, exist_ok=True)
 MIN_FLIP_EVENTS = 100
 NAMES = {
     "GSE97356": "World Trade Center responders (n = 324)",
-    "GSE81761": "Military veterans (n = 109)",
+    "GSE81761": "Military service members, baseline samples (n = 66)",
     "GSE67663": "PTSD with depression (n = 184)",
 }
 ORDER = ["GSE97356", "GSE81761", "GSE67663"]
@@ -68,8 +68,9 @@ p.add_run(
     "flip rate, the within-condition permutation null (mean and standard deviation, "
     "diagnostic labels permuted with group sizes preserved, 1,000 permutations), the excess "
     "of the observed rate over the null mean in percentage points, and the one-sided "
-    "p-value that the observed rate is at or above the null. The excess, not the absolute "
-    "rate, is the quantity comparable across cohorts and adjustments. A pair whose "
+    "p-value that the observed rate is at or above the null. The excess is descriptive. "
+    "Neither the rate nor the excess is comparable across cohorts or adjustments; the "
+    "interpretable quantity in each row is its p-value against its own null. A pair whose "
     "correlation is exactly zero in one group is not counted as a reversal, since a "
     "correlation of zero has no direction."
 ).font.size = Pt(9)

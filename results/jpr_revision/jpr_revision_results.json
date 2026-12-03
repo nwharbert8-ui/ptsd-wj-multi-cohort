@@ -25,35 +25,6 @@
     }
   },
   {
-    "gse_id": "GSE81761",
-    "name": "Military PTSD (Breen et al. 2015)",
-    "n_genes_capped": 15000,
-    "n_ctrl": 47,
-    "n_ptsd": 62,
-    "wj_unsigned_capped": 0.7327,
-    "wj_shifted_capped": 0.8649,
-    "wj_unsigned_celltype_adj": 0.6139,
-    "covariates_used": [
-      "sex",
-      "age"
-    ],
-    "wj_unsigned_covariate_adj": 0.7427,
-    "perm_diff_corr": {
-      "FKBP5": {
-        "gene": "FKBP5",
-        "obs_mean_abs_dr": 0.117,
-        "perm_p": 0.6103896103896104,
-        "n_perm": 1000
-      },
-      "SIGMAR1": {
-        "gene": "SIGMAR1",
-        "obs_mean_abs_dr": 0.1005,
-        "perm_p": 0.8751248751248751,
-        "n_perm": 1000
-      }
-    }
-  },
-  {
     "gse_id": "GSE67663",
     "name": "PTSD + Depression Comorbidity",
     "n_genes_capped": 8557,
@@ -84,6 +55,35 @@
         "gene": "SIGMAR1",
         "obs_mean_abs_dr": 0.1436,
         "perm_p": 0.10789210789210789,
+        "n_perm": 1000
+      }
+    }
+  },
+  {
+    "gse_id": "GSE81761",
+    "name": "Military service members (Rusch et al. 2019)",
+    "n_genes_capped": 15000,
+    "n_ctrl": 27,
+    "n_ptsd": 39,
+    "wj_unsigned_capped": 0.6636,
+    "wj_shifted_capped": 0.8227,
+    "wj_unsigned_celltype_adj": 0.5634,
+    "covariates_used": [
+      "sex",
+      "age"
+    ],
+    "wj_unsigned_covariate_adj": 0.6695,
+    "perm_diff_corr": {
+      "FKBP5": {
+        "gene": "FKBP5",
+        "obs_mean_abs_dr": 0.1732,
+        "perm_p": 0.38961038961038963,
+        "n_perm": 1000
+      },
+      "SIGMAR1": {
+        "gene": "SIGMAR1",
+        "obs_mean_abs_dr": 0.1322,
+        "perm_p": 0.8181818181818182,
         "n_perm": 1000
       }
     }

@@ -1,0 +1,37 @@
+{
+  "_generated": "2026-12-02",
+  "n_perm": 1000,
+  "p_definition": "fraction of label permutations with index at or below the observed index",
+  "cohorts": {
+    "GSE97356": {
+      "wj_unsigned": 0.8537,
+      "wj_shifted": 0.949,
+      "perm_p": 0.25,
+      "n_control": 201,
+      "n_ptsd": 123,
+      "n_genes": 13980,
+      "source": "results/comprehensive_summary.json"
+    },
+    "GSE67663": {
+      "wj_unsigned": 0.5439,
+      "wj_shifted": 0.8841,
+      "perm_p": 0.084,
+      "n_control": 72,
+      "n_ptsd": 112,
+      "n_genes": 8557,
+      "source": "results/comprehensive_summary.json"
+    },
+    "GSE81761": {
+      "wj_unsigned": 0.6636,
+      "wj_shifted": 0.8227,
+      "perm_p": 0.046,
+      "null_mean": 0.7077,
+      "null_sd": 0.022,
+      "n_control": 27,
+      "n_ptsd": 39,
+      "n_genes": 15000,
+      "analysis_unit": "one baseline sample per subject",
+      "source": "results/jpr_revision/military_wj_permutation.json"
+    }
+  }
+}

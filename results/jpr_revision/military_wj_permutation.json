@@ -1,0 +1,17 @@
+{
+  "gse": "GSE81761",
+  "analysis_unit": "one baseline sample per subject",
+  "n_genes": 15000,
+  "n_control": 27,
+  "n_ptsd": 39,
+  "wj_unsigned": 0.6636,
+  "wj_shifted": 0.8227,
+  "n_perm": 1000,
+  "random_seed": 42,
+  "null_mean": 0.7077,
+  "null_sd": 0.022,
+  "perm_p": 0.046,
+  "perm_p_plus_one": 0.047,
+  "p_definition": "perm_p is the fraction of permutations with index at or below the observed index, as in the primary pipeline; perm_p_plus_one adds one to numerator and denominator",
+  "runtime_minutes": 52.44
+}
