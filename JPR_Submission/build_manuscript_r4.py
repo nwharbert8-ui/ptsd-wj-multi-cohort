@@ -601,11 +601,17 @@ para(f"The directional test was repeated under {len(N.ADJ)} adjustments beyond t
      f"{N.p3(N.cfg_p('hpa_lineage'))} and the study-assembled panel p = "
      f"{N.p3(N.cfg_p('marker_all'))}, against p = {N.p3(N.cfg_p('raw'))} unadjusted. Six "
      f"leave-one-population-out variants, each dropping one population from the study "
-     f"panel, span p = {N.p3(_llo)} to {N.p3(_lhi)}. Within that range the attenuation is "
-     f"not uniform. Dropping the CD4 T-cell score restores significance (p = "
+     f"panel, span p = {N.p3(_llo)} to {N.p3(_lhi)}. "
+     f"Dropping the CD4 T-cell score restores significance (p = "
      f"{N.p3(N.cfg_p('loo_CD4_T'))}). Dropping any one of the other five scores does not "
-     f"(p = {N.p3(_lnlo)} to {N.p3(_lnhi)}). The attenuation therefore depends on the CD4 "
+     f"(p = {N.p3(_lnlo)} to {N.p3(_lnhi)}), although without the B-cell score the "
+     f"unstratified value is p = {N.p3(N.RES['loo_B']['0.0']['p_obs_ge_null'])}. The "
+     f"attenuation therefore depends mainly on the CD4 "
      f"T-cell score, not on leukocyte composition in general.", after=4)
+# the sentence above names the one non-CD4 variant that touches 0.05 at any interpreted
+# stratum; stop the build if another variant does
+assert [k for k in N.LOO if k != "loo_CD4_T"
+        and N.cfg_p_range(k)[0] < 0.05] == ["loo_B"]
 _pslo, _pshi = (min(N.cfg_p(k) for k in N.PC_SIG), max(N.cfg_p(k) for k in N.PC_SIG))
 _pc10 = N.RES["pc10"]
 _pcf = [N.RES[k]["0.2"]["n_flip"] for k in N.PCS]
